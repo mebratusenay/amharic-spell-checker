@@ -1,0 +1,3862 @@
+{
+  "total_sentences": 163,
+  "total_error_words": 247,
+  "model": {
+    "precision": 0.8741,
+    "recall": 0.9555,
+    "f1": 0.913,
+    "tp": 236,
+    "fp": 34,
+    "fn": 11,
+    "top1_correction_accuracy": 0.7895
+  },
+  "baseline": {
+    "precision": 0.8741,
+    "recall": 0.9555,
+    "f1": 0.913,
+    "tp": 236,
+    "fp": 34,
+    "fn": 11
+  },
+  "details": [
+    {
+      "corrupted": "ሰዉ ቤቲ ሄደ",
+      "words": [
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ቤቲ",
+          "is_error": true,
+          "expected": "ቤት",
+          "model_detected": true,
+          "top1": "ቤቱ"
+        },
+        {
+          "word": "ሄደ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ልጅ ትምህረት ቤት ሄደ",
+      "words": [
+        {
+          "word": "ልጅ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        },
+        {
+          "word": "ቤት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሄደ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ኢትዮፒያ ሀገሬ ናት",
+      "words": [
+        {
+          "word": "ኢትዮፒያ",
+          "is_error": true,
+          "expected": "ኢትዮጵያ",
+          "model_detected": true,
+          "top1": "ኢትዮጵያ"
+        },
+        {
+          "word": "ሀገሬ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሀገር"
+        },
+        {
+          "word": "ናት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "አዲሥ አበባ ከተማ ናት",
+      "words": [
+        {
+          "word": "አዲሥ",
+          "is_error": true,
+          "expected": "አዲስ",
+          "model_detected": true,
+          "top1": "አዲስ"
+        },
+        {
+          "word": "አበባ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ከተማ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ናት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ፃሃይ ወጣ",
+      "words": [
+        {
+          "word": "ፃሃይ",
+          "is_error": true,
+          "expected": "ፀሐይ",
+          "model_detected": true,
+          "top1": "ውሃ"
+        },
+        {
+          "word": "ወጣ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "መጣ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቋንቋ ፊዴላት",
+      "words": [
+        {
+          "word": "ቋንቋ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፊዴላት",
+          "is_error": true,
+          "expected": "ፊደላት",
+          "model_detected": true,
+          "top1": "ፊደላት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ጠሩ ሰዉ ነው",
+      "words": [
+        {
+          "word": "ጠሩ",
+          "is_error": true,
+          "expected": "ጥሩ",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        },
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ነው",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ምድብ በላ",
+      "words": [
+        {
+          "word": "ምድብ",
+          "is_error": true,
+          "expected": "ምግብ",
+          "model_detected": true,
+          "top1": "ምግብ"
+        },
+        {
+          "word": "በላ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ተምሃሪ ጻፈ",
+      "words": [
+        {
+          "word": "ተምሃሪ",
+          "is_error": true,
+          "expected": "ተማሪ",
+          "model_detected": true,
+          "top1": "ተማሪ"
+        },
+        {
+          "word": "ጻፈ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቤት ትልቅ ነዉ",
+      "words": [
+        {
+          "word": "ቤት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ትልቅ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነው"
+        }
+      ]
+    },
+    {
+      "corrupted": "ዉሃ ጠጣ",
+      "words": [
+        {
+          "word": "ዉሃ",
+          "is_error": true,
+          "expected": "ውሃ",
+          "model_detected": true,
+          "top1": "ውሃ"
+        },
+        {
+          "word": "ጠጣ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "መጻሃፍ አነበበ",
+      "words": [
+        {
+          "word": "መጻሃፍ",
+          "is_error": true,
+          "expected": "መጽሐፍ",
+          "model_detected": true,
+          "top1": "መጽሐፍ"
+        },
+        {
+          "word": "አነበበ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ደህና ሁነ",
+      "words": [
+        {
+          "word": "ደህና",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሁነ",
+          "is_error": true,
+          "expected": "ሁን",
+          "model_detected": true,
+          "top1": "ሁን"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዓት ስንት ነዉ",
+      "words": [
+        {
+          "word": "ሰዓት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ስንት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነው"
+        }
+      ]
+    },
+    {
+      "corrupted": "አባት እናት ሠሩ",
+      "words": [
+        {
+          "word": "አባት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "እናት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሠሩ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ከተማ ጠሩ ናት",
+      "words": [
+        {
+          "word": "ከተማ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ጠሩ",
+          "is_error": true,
+          "expected": "ጥሩ",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        },
+        {
+          "word": "ናት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሃገር ወደዳት",
+      "words": [
+        {
+          "word": "ሃገር",
+          "is_error": true,
+          "expected": "ሀገር",
+          "model_detected": true,
+          "top1": "ሀገር"
+        },
+        {
+          "word": "ወደዳት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ፊደላት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቀን ምሸት ሌሊት",
+      "words": [
+        {
+          "word": "ቀን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ምሸት",
+          "is_error": true,
+          "expected": "ምሽት",
+          "model_detected": true,
+          "top1": "ምሽት"
+        },
+        {
+          "word": "ሌሊት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ፈጣን ሩጫ",
+      "words": [
+        {
+          "word": "ፈጣን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሩጫ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ብልህ ተምሃሪ ነዉ",
+      "words": [
+        {
+          "word": "ብልህ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ተምሃሪ",
+          "is_error": true,
+          "expected": "ተማሪ",
+          "model_detected": true,
+          "top1": "ተማሪ"
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነገ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ጫካ ተራሮ ወንዝ",
+      "words": [
+        {
+          "word": "ጫካ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ተራሮ",
+          "is_error": true,
+          "expected": "ተራራ",
+          "model_detected": true,
+          "top1": "ተራራ"
+        },
+        {
+          "word": "ወንዝ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ስልክ ኮምፒዩተር",
+      "words": [
+        {
+          "word": "ስልክ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ኮምፒዩተር",
+          "is_error": true,
+          "expected": "ኮምፒውተር",
+          "model_detected": true,
+          "top1": "ኮምፒውተር"
+        }
+      ]
+    },
+    {
+      "corrupted": "ዶክተር ሆስፒታሌ",
+      "words": [
+        {
+          "word": "ዶክተር",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሆስፒታሌ",
+          "is_error": true,
+          "expected": "ሆስፒታል",
+          "model_detected": true,
+          "top1": "ሆስፒታል"
+        }
+      ]
+    },
+    {
+      "corrupted": "ዩኒቬርሲቲ ትምህርት",
+      "words": [
+        {
+          "word": "ዩኒቬርሲቲ",
+          "is_error": true,
+          "expected": "ዩኒቨርሲቲ",
+          "model_detected": true,
+          "top1": "ዩኒቨርሲቲ"
+        },
+        {
+          "word": "ትምህርት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ስህተት ሳትስሩ",
+      "words": [
+        {
+          "word": "ስህተት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሳትስሩ",
+          "is_error": true,
+          "expected": "ሳትሠሩ",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሶፍዌር ፕሮግራም",
+      "words": [
+        {
+          "word": "ሶፍዌር",
+          "is_error": true,
+          "expected": "ሶፍትዌር",
+          "model_detected": true,
+          "top1": "ሶፍትዌር"
+        },
+        {
+          "word": "ፕሮግራም",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ኢንተርኔት ዌብሳይቲ",
+      "words": [
+        {
+          "word": "ኢንተርኔት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ዌብሳይቲ",
+          "is_error": true,
+          "expected": "ዌብሳይት",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሪፑርት ደብዳቤ",
+      "words": [
+        {
+          "word": "ሪፑርት",
+          "is_error": true,
+          "expected": "ሪፖርት",
+          "model_detected": true,
+          "top1": "ሪፖርት"
+        },
+        {
+          "word": "ደብዳቤ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ወደዳ ፈራ ሳቀ",
+      "words": [
+        {
+          "word": "ወደዳ",
+          "is_error": true,
+          "expected": "ወደደ",
+          "model_detected": true,
+          "top1": "ወደደ"
+        },
+        {
+          "word": "ፈራ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሳቀ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ትናንት ነገ አሁነ",
+      "words": [
+        {
+          "word": "ትናንት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ነገ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "አሁነ",
+          "is_error": true,
+          "expected": "አሁን",
+          "model_detected": true,
+          "top1": "አሁን"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሃዘን ደስታ",
+      "words": [
+        {
+          "word": "ሃዘን",
+          "is_error": true,
+          "expected": "ሀዘን",
+          "model_detected": true,
+          "top1": "ሀዘን"
+        },
+        {
+          "word": "ደስታ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቆንጆ ሴቲ",
+      "words": [
+        {
+          "word": "ቆንጆ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሴቲ",
+          "is_error": true,
+          "expected": "ሴት",
+          "model_detected": true,
+          "top1": "ሰው"
+        }
+      ]
+    },
+    {
+      "corrupted": "ብዙ ሰዉቅ ነበሩ",
+      "words": [
+        {
+          "word": "ብዙ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሰዉቅ",
+          "is_error": true,
+          "expected": "ሰዎች",
+          "model_detected": true,
+          "top1": "ሰዉ"
+        },
+        {
+          "word": "ነበሩ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፍሬ አተክልት",
+      "words": [
+        {
+          "word": "ፍሬ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰው"
+        },
+        {
+          "word": "አተክልት",
+          "is_error": true,
+          "expected": "አትክልት",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ፖሊስ ባንክ ገበያ",
+      "words": [
+        {
+          "word": "ፖሊስ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ባንክ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ገበያ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "በላ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሞቃቷ ቀዝቃዛ",
+      "words": [
+        {
+          "word": "ሞቃቷ",
+          "is_error": true,
+          "expected": "ሞቃት",
+          "model_detected": true,
+          "top1": "ሞቃት"
+        },
+        {
+          "word": "ቀዝቃዛ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ረዳ ሠሩ ተምሃረ",
+      "words": [
+        {
+          "word": "ረዳ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰው"
+        },
+        {
+          "word": "ሠሩ",
+          "is_error": true,
+          "expected": "ሠራ",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ተምሃረ",
+          "is_error": true,
+          "expected": "ተማረ",
+          "model_detected": true,
+          "top1": "ተማረ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ምድር ሰምይ ጨረቃ",
+      "words": [
+        {
+          "word": "ምድር",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሀገር"
+        },
+        {
+          "word": "ሰምይ",
+          "is_error": true,
+          "expected": "ሰማይ",
+          "model_detected": true,
+          "top1": "ሰማይ"
+        },
+        {
+          "word": "ጨረቃ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ኮከብ ፀሃይ",
+      "words": [
+        {
+          "word": "ኮከብ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ምግብ"
+        },
+        {
+          "word": "ፀሃይ",
+          "is_error": true,
+          "expected": "ፀሐይ",
+          "model_detected": true,
+          "top1": "ፀሐይ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ጽሑፍ ሰነዲ ሪፖርት",
+      "words": [
+        {
+          "word": "ጽሑፍ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሰነዲ",
+          "is_error": true,
+          "expected": "ሰነድ",
+          "model_detected": true,
+          "top1": "ሰነድ"
+        },
+        {
+          "word": "ሪፖርት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቴክኖሎጂ ዲጅታል",
+      "words": [
+        {
+          "word": "ቴክኖሎጂ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ዲጅታል",
+          "is_error": true,
+          "expected": "ዲጂታል",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ስቴዲየም ፓርክ",
+      "words": [
+        {
+          "word": "ስቴዲየም",
+          "is_error": true,
+          "expected": "ስታዲየም",
+          "model_detected": true,
+          "top1": ""
+        },
+        {
+          "word": "ፓርክ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ስልክ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሱቅ ሆቴሊ ቢሮ",
+      "words": [
+        {
+          "word": "ሱቅ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰው"
+        },
+        {
+          "word": "ሆቴሊ",
+          "is_error": true,
+          "expected": "ሆቴል",
+          "model_detected": true,
+          "top1": "ሆነ"
+        },
+        {
+          "word": "ቢሮ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ደፋረ ሰው ነው",
+      "words": [
+        {
+          "word": "ደፋረ",
+          "is_error": true,
+          "expected": "ደፋር",
+          "model_detected": true,
+          "top1": "ደፋር"
+        },
+        {
+          "word": "ሰው",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ነው",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ድሃ ሀብታሞ",
+      "words": [
+        {
+          "word": "ድሃ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሀብታሞ",
+          "is_error": true,
+          "expected": "ሀብታም",
+          "model_detected": true,
+          "top1": "ሀብታም"
+        }
+      ]
+    },
+    {
+      "corrupted": "ጣዋት ምሽት",
+      "words": [
+        {
+          "word": "ጣዋት",
+          "is_error": true,
+          "expected": "ጠዋት",
+          "model_detected": true,
+          "top1": "ጠዋት"
+        },
+        {
+          "word": "ምሽት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "አዲሥ ሃገር",
+      "words": [
+        {
+          "word": "አዲሥ",
+          "is_error": true,
+          "expected": "አዲስ",
+          "model_detected": true,
+          "top1": "አዲስ"
+        },
+        {
+          "word": "ሃገር",
+          "is_error": true,
+          "expected": "ሀገር",
+          "model_detected": true,
+          "top1": "ሀገር"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሥራ ቢሮ ትምህረት",
+      "words": [
+        {
+          "word": "ሥራ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ቢሮ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ደህና ሁን ሌሊቲ",
+      "words": [
+        {
+          "word": "ደህና",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሁን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሌሊቲ",
+          "is_error": true,
+          "expected": "ሌሊት",
+          "model_detected": true,
+          "top1": "ሌሊት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፈጥነ ሮጠ",
+      "words": [
+        {
+          "word": "ፈጥነ",
+          "is_error": true,
+          "expected": "ፈጥኖ",
+          "model_detected": true,
+          "top1": "ፈጥኖ"
+        },
+        {
+          "word": "ሮጠ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰው"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቀስ ቀስ ሄዲ",
+      "words": [
+        {
+          "word": "ቀስ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ቀስ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሄዲ",
+          "is_error": true,
+          "expected": "ሄደ",
+          "model_detected": true,
+          "top1": "ሄደ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሁልጊዝ ጥሩ ሁን",
+      "words": [
+        {
+          "word": "ሁልጊዝ",
+          "is_error": true,
+          "expected": "ሁልጊዜ",
+          "model_detected": true,
+          "top1": "ሁልጊዜ"
+        },
+        {
+          "word": "ጥሩ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሁን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "አንዳን ሰዎቅ",
+      "words": [
+        {
+          "word": "አንዳን",
+          "is_error": true,
+          "expected": "አንዳንድ",
+          "model_detected": true,
+          "top1": "አሁን"
+        },
+        {
+          "word": "ሰዎቅ",
+          "is_error": true,
+          "expected": "ሰዎች",
+          "model_detected": true,
+          "top1": "ሰዎች"
+        }
+      ]
+    },
+    {
+      "corrupted": "በጣም ዴስ ይላል",
+      "words": [
+        {
+          "word": "በጣም",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ዴስ",
+          "is_error": true,
+          "expected": "ደስ",
+          "model_detected": true,
+          "top1": "ደስ"
+        },
+        {
+          "word": "ይላል",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "እዚሂ እዚያ",
+      "words": [
+        {
+          "word": "እዚሂ",
+          "is_error": true,
+          "expected": "እዚህ",
+          "model_detected": true,
+          "top1": "እናት"
+        },
+        {
+          "word": "እዚያ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "እናት"
+        }
+      ]
+    },
+    {
+      "corrupted": "እንዲዚህ አድርግ",
+      "words": [
+        {
+          "word": "እንዲዚህ",
+          "is_error": true,
+          "expected": "እንደዚህ",
+          "model_detected": true,
+          "top1": ""
+        },
+        {
+          "word": "አድርግ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ትርጉሚ ምርምር",
+      "words": [
+        {
+          "word": "ትርጉሚ",
+          "is_error": true,
+          "expected": "ትርጉም",
+          "model_detected": true,
+          "top1": ""
+        },
+        {
+          "word": "ምርምር",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ጋዜጣኛ ዘጋቢ",
+      "words": [
+        {
+          "word": "ጋዜጣኛ",
+          "is_error": true,
+          "expected": "ጋዜጠኛ",
+          "model_detected": true,
+          "top1": ""
+        },
+        {
+          "word": "ዘጋቢ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ዘፈነ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፕሮጀቅት ሪፖርት",
+      "words": [
+        {
+          "word": "ፕሮጀቅት",
+          "is_error": true,
+          "expected": "ፕሮጀክት",
+          "model_detected": true,
+          "top1": "ፕሮጀክት"
+        },
+        {
+          "word": "ሪፖርት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ማስታወሻ ጸሕፈት",
+      "words": [
+        {
+          "word": "ማስታወሻ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": ""
+        },
+        {
+          "word": "ጸሕፈት",
+          "is_error": true,
+          "expected": "ጽሕፈት",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "አርቴፊሻሊ ኢንተሊጀንስ",
+      "words": [
+        {
+          "word": "አርቴፊሻሊ",
+          "is_error": true,
+          "expected": "አርቴፊሻል",
+          "model_detected": true,
+          "top1": ""
+        },
+        {
+          "word": "ኢንተሊጀንስ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሶፍዌር ሃርዌር",
+      "words": [
+        {
+          "word": "ሶፍዌር",
+          "is_error": true,
+          "expected": "ሶፍትዌር",
+          "model_detected": true,
+          "top1": "ሶፍትዌር"
+        },
+        {
+          "word": "ሃርዌር",
+          "is_error": true,
+          "expected": "ሃርድዌር",
+          "model_detected": true,
+          "top1": "ሃርድዌር"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሲስቴም ዲዛይን",
+      "words": [
+        {
+          "word": "ሲስቴም",
+          "is_error": true,
+          "expected": "ሲስተም",
+          "model_detected": true,
+          "top1": "ሲስተም"
+        },
+        {
+          "word": "ዲዛይን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ወንዝ ተራሮ ጫካ",
+      "words": [
+        {
+          "word": "ወንዝ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ተራሮ",
+          "is_error": true,
+          "expected": "ተራራ",
+          "model_detected": true,
+          "top1": "ተራራ"
+        },
+        {
+          "word": "ጫካ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዉቅ ተናግሩ",
+      "words": [
+        {
+          "word": "ሰዉቅ",
+          "is_error": true,
+          "expected": "ሰዎች",
+          "model_detected": true,
+          "top1": "ሰዉ"
+        },
+        {
+          "word": "ተናግሩ",
+          "is_error": true,
+          "expected": "ተናገሩ",
+          "model_detected": true,
+          "top1": "ተናገሩ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ዘፈኒ ጨፈረ",
+      "words": [
+        {
+          "word": "ዘፈኒ",
+          "is_error": true,
+          "expected": "ዘፈነ",
+          "model_detected": true,
+          "top1": "ዘፈነ"
+        },
+        {
+          "word": "ጨፈረ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "አለቀሱ ፈራ",
+      "words": [
+        {
+          "word": "አለቀሱ",
+          "is_error": true,
+          "expected": "አለቀሰ",
+          "model_detected": true,
+          "top1": "አለቀሰ"
+        },
+        {
+          "word": "ፈራ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሞኝ ብልሂ",
+      "words": [
+        {
+          "word": "ሞኝ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ብልሂ",
+          "is_error": true,
+          "expected": "ብልህ",
+          "model_detected": true,
+          "top1": "ብልህ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቆንጆ አዲሥ ቤቲ",
+      "words": [
+        {
+          "word": "ቆንጆ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "አዲሥ",
+          "is_error": true,
+          "expected": "አዲስ",
+          "model_detected": true,
+          "top1": "አዲስ"
+        },
+        {
+          "word": "ቤቲ",
+          "is_error": true,
+          "expected": "ቤት",
+          "model_detected": true,
+          "top1": "ቤት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሃዘን ደስቻ ሳቀ",
+      "words": [
+        {
+          "word": "ሃዘን",
+          "is_error": true,
+          "expected": "ሀዘን",
+          "model_detected": true,
+          "top1": "ሀዘን"
+        },
+        {
+          "word": "ደስቻ",
+          "is_error": true,
+          "expected": "ደስታ",
+          "model_detected": true,
+          "top1": "ደስ"
+        },
+        {
+          "word": "ሳቀ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቤተ-ክርስቲያን መስጊዲ",
+      "words": [
+        {
+          "word": "ቤተ-ክርስቲያን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "መስጊዲ",
+          "is_error": true,
+          "expected": "መስጊድ",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ምርምር ፕሮጀቅት",
+      "words": [
+        {
+          "word": "ምርምር",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፕሮጀቅት",
+          "is_error": true,
+          "expected": "ፕሮጀክት",
+          "model_detected": true,
+          "top1": "ፕሮጀክት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ደብዳቤ ጻፋ",
+      "words": [
+        {
+          "word": "ደብዳቤ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ጻፋ",
+          "is_error": true,
+          "expected": "ጻፈ",
+          "model_detected": true,
+          "top1": "ጻፈ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ትምህረት ቤት ተምሃሪ",
+      "words": [
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        },
+        {
+          "word": "ቤት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ተምሃሪ",
+          "is_error": true,
+          "expected": "ተማሪ",
+          "model_detected": true,
+          "top1": "ተማሪ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሥራ ሰራ",
+      "words": [
+        {
+          "word": "ሥራ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሰራ",
+          "is_error": true,
+          "expected": "ሠራ",
+          "model_detected": true,
+          "top1": "ሠራ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቋንቋ ትምህረት",
+      "words": [
+        {
+          "word": "ቋንቋ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፊደሊ ፊደላት",
+      "words": [
+        {
+          "word": "ፊደሊ",
+          "is_error": true,
+          "expected": "ፊደል",
+          "model_detected": true,
+          "top1": "ፊደል"
+        },
+        {
+          "word": "ፊደላት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ጽሑፍ ሰነዲ",
+      "words": [
+        {
+          "word": "ጽሑፍ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሰነዲ",
+          "is_error": true,
+          "expected": "ሰነድ",
+          "model_detected": true,
+          "top1": "ሰነድ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሶፍዌር ፕሮግራሚ",
+      "words": [
+        {
+          "word": "ሶፍዌር",
+          "is_error": true,
+          "expected": "ሶፍትዌር",
+          "model_detected": true,
+          "top1": "ሶፍትዌር"
+        },
+        {
+          "word": "ፕሮግራሚ",
+          "is_error": true,
+          "expected": "ፕሮግራም",
+          "model_detected": true,
+          "top1": "ፕሮግራም"
+        }
+      ]
+    },
+    {
+      "corrupted": "ኮምፒዩተር ስልኩ",
+      "words": [
+        {
+          "word": "ኮምፒዩተር",
+          "is_error": true,
+          "expected": "ኮምፒውተር",
+          "model_detected": true,
+          "top1": "ኮምፒውተር"
+        },
+        {
+          "word": "ስልኩ",
+          "is_error": true,
+          "expected": "ስልክ",
+          "model_detected": true,
+          "top1": "ስልክ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዉ ቤቱ ሄዲ",
+      "words": [
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ቤቱ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሄዲ",
+          "is_error": true,
+          "expected": "ሄደ",
+          "model_detected": true,
+          "top1": "ሄደ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ምድብ ደህና ነዉ",
+      "words": [
+        {
+          "word": "ምድብ",
+          "is_error": true,
+          "expected": "ምግብ",
+          "model_detected": true,
+          "top1": "ምግብ"
+        },
+        {
+          "word": "ደህና",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነው"
+        }
+      ]
+    },
+    {
+      "corrupted": "አዲሥ አበባ",
+      "words": [
+        {
+          "word": "አዲሥ",
+          "is_error": true,
+          "expected": "አዲስ",
+          "model_detected": true,
+          "top1": "አዲስ"
+        },
+        {
+          "word": "አበባ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰምይ ሰማያዊ ነዉ",
+      "words": [
+        {
+          "word": "ሰምይ",
+          "is_error": true,
+          "expected": "ሰማይ",
+          "model_detected": true,
+          "top1": "ሰማይ"
+        },
+        {
+          "word": "ሰማያዊ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰማይ"
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነው"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፈጣን ፈረሶ",
+      "words": [
+        {
+          "word": "ፈጣን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፈረሶ",
+          "is_error": true,
+          "expected": "ፈረስ",
+          "model_detected": true,
+          "top1": "ፈጣን"
+        }
+      ]
+    },
+    {
+      "corrupted": "ብዝ ቀናት",
+      "words": [
+        {
+          "word": "ብዝ",
+          "is_error": true,
+          "expected": "ብዙ",
+          "model_detected": true,
+          "top1": "ብዙ"
+        },
+        {
+          "word": "ቀናት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሀብታሞ ሰው ነዉ",
+      "words": [
+        {
+          "word": "ሀብታሞ",
+          "is_error": true,
+          "expected": "ሀብታም",
+          "model_detected": true,
+          "top1": "ሀብታም"
+        },
+        {
+          "word": "ሰው",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነው"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፍትሃዊ ፍርዲ",
+      "words": [
+        {
+          "word": "ፍትሃዊ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": ""
+        },
+        {
+          "word": "ፍርዲ",
+          "is_error": true,
+          "expected": "ፍርድ",
+          "model_detected": true,
+          "top1": "ዘርፍ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቴክኖሎጂ ዘርፊ",
+      "words": [
+        {
+          "word": "ቴክኖሎጂ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ዘርፊ",
+          "is_error": true,
+          "expected": "ዘርፍ",
+          "model_detected": true,
+          "top1": "ዘርፍ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሪፑርት አቀረበ",
+      "words": [
+        {
+          "word": "ሪፑርት",
+          "is_error": true,
+          "expected": "ሪፖርት",
+          "model_detected": true,
+          "top1": "ሪፖርት"
+        },
+        {
+          "word": "አቀረበ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ፕሮጀቅት ተጠናቀቀ",
+      "words": [
+        {
+          "word": "ፕሮጀቅት",
+          "is_error": true,
+          "expected": "ፕሮጀክት",
+          "model_detected": true,
+          "top1": "ፕሮጀክት"
+        },
+        {
+          "word": "ተጠናቀቀ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ዩኒቬርሲቲ ምሩቅ",
+      "words": [
+        {
+          "word": "ዩኒቬርሲቲ",
+          "is_error": true,
+          "expected": "ዩኒቨርሲቲ",
+          "model_detected": true,
+          "top1": "ዩኒቨርሲቲ"
+        },
+        {
+          "word": "ምሩቅ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ምርምር ወረቀቲ",
+      "words": [
+        {
+          "word": "ምርምር",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ወረቀቲ",
+          "is_error": true,
+          "expected": "ወረቀት",
+          "model_detected": true,
+          "top1": "ወረቀት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ደህና ቀን ይሁነ",
+      "words": [
+        {
+          "word": "ደህና",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ቀን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ይሁነ",
+          "is_error": true,
+          "expected": "ይሁን",
+          "model_detected": true,
+          "top1": "ይሁን"
+        }
+      ]
+    },
+    {
+      "corrupted": "ጠሩ ሥራ ሰራ",
+      "words": [
+        {
+          "word": "ጠሩ",
+          "is_error": true,
+          "expected": "ጥሩ",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        },
+        {
+          "word": "ሥራ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሰራ",
+          "is_error": true,
+          "expected": "ሠራ",
+          "model_detected": true,
+          "top1": "ሠራ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዉቅ ተሰባሰቡ",
+      "words": [
+        {
+          "word": "ሰዉቅ",
+          "is_error": true,
+          "expected": "ሰዎች",
+          "model_detected": true,
+          "top1": "ሰዉ"
+        },
+        {
+          "word": "ተሰባሰቡ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ኢትዮፒያ ሰላሚ ይሁን",
+      "words": [
+        {
+          "word": "ኢትዮፒያ",
+          "is_error": true,
+          "expected": "ኢትዮጵያ",
+          "model_detected": true,
+          "top1": "ኢትዮጵያ"
+        },
+        {
+          "word": "ሰላሚ",
+          "is_error": true,
+          "expected": "ሰላም",
+          "model_detected": true,
+          "top1": "ሰው"
+        },
+        {
+          "word": "ይሁን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቋንቋ ፊዴላት ትምህረት",
+      "words": [
+        {
+          "word": "ቋንቋ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፊዴላት",
+          "is_error": true,
+          "expected": "ፊደላት",
+          "model_detected": true,
+          "top1": "ፊደላት"
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሌሊቲ ጣዋት",
+      "words": [
+        {
+          "word": "ሌሊቲ",
+          "is_error": true,
+          "expected": "ሌሊት",
+          "model_detected": true,
+          "top1": "ሌሊት"
+        },
+        {
+          "word": "ጣዋት",
+          "is_error": true,
+          "expected": "ጠዋት",
+          "model_detected": true,
+          "top1": "ጠዋት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ወተቲ ስጋ ዳቦ",
+      "words": [
+        {
+          "word": "ወተቲ",
+          "is_error": true,
+          "expected": "ወተት",
+          "model_detected": true,
+          "top1": "ከተማ"
+        },
+        {
+          "word": "ስጋ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰው"
+        },
+        {
+          "word": "ዳቦ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰው"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዓቲ ስንት ሆነ",
+      "words": [
+        {
+          "word": "ሰዓቲ",
+          "is_error": true,
+          "expected": "ሰዓት",
+          "model_detected": true,
+          "top1": "ሰዓት"
+        },
+        {
+          "word": "ስንት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሆነ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ረጂም ጊዜ ፈጀ",
+      "words": [
+        {
+          "word": "ረጂም",
+          "is_error": true,
+          "expected": "ረጅም",
+          "model_detected": true,
+          "top1": "በጣም"
+        },
+        {
+          "word": "ጊዜ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰው"
+        },
+        {
+          "word": "ፈጀ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ፈራ"
+        }
+      ]
+    },
+    {
+      "corrupted": "አጭሩ ቀን",
+      "words": [
+        {
+          "word": "አጭሩ",
+          "is_error": true,
+          "expected": "አጭር",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        },
+        {
+          "word": "ቀን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቀዝቃዛ ዉሃ",
+      "words": [
+        {
+          "word": "ቀዝቃዛ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ዉሃ",
+          "is_error": true,
+          "expected": "ውሃ",
+          "model_detected": true,
+          "top1": "ውሃ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሞቃቷ ምሸት",
+      "words": [
+        {
+          "word": "ሞቃቷ",
+          "is_error": true,
+          "expected": "ሞቃት",
+          "model_detected": true,
+          "top1": "ሞቃት"
+        },
+        {
+          "word": "ምሸት",
+          "is_error": true,
+          "expected": "ምሽት",
+          "model_detected": true,
+          "top1": "ምሽት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዉ ሰዉ ተሰባሰቡ",
+      "words": [
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ተሰባሰቡ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ጠሩ ሥሩ",
+      "words": [
+        {
+          "word": "ጠሩ",
+          "is_error": true,
+          "expected": "ጥሩ",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        },
+        {
+          "word": "ሥሩ",
+          "is_error": true,
+          "expected": "ሥራ",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቋንቋ ፊደሎቻቻን",
+      "words": [
+        {
+          "word": "ቋንቋ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፊደሎቻቻን",
+          "is_error": true,
+          "expected": "ፊደሎቻችን",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሃገር ወዳጆቻቸን",
+      "words": [
+        {
+          "word": "ሃገር",
+          "is_error": true,
+          "expected": "ሀገር",
+          "model_detected": true,
+          "top1": "ሀገር"
+        },
+        {
+          "word": "ወዳጆቻቸን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ምድሩ ሰፊ ነዉ",
+      "words": [
+        {
+          "word": "ምድሩ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        },
+        {
+          "word": "ሰፊ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰው"
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነው"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፀሃዩ ሞቃት ነዉ",
+      "words": [
+        {
+          "word": "ፀሃዩ",
+          "is_error": true,
+          "expected": "ፀሐዩ",
+          "model_detected": true,
+          "top1": "ፀሐዩ"
+        },
+        {
+          "word": "ሞቃት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነው"
+        }
+      ]
+    },
+    {
+      "corrupted": "ጸሎቴ ተቀበሉ",
+      "words": [
+        {
+          "word": "ጸሎቴ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ምኞቴ"
+        },
+        {
+          "word": "ተቀበሉ",
+          "is_error": true,
+          "expected": "ተቀበለ",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ምኞቴ ትምህረት ነዉ",
+      "words": [
+        {
+          "word": "ምኞቴ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነገ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዉ ቤቱ ሄዲ ምድብ ጠጣ",
+      "words": [
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ቤቱ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሄዲ",
+          "is_error": true,
+          "expected": "ሄደ",
+          "model_detected": true,
+          "top1": "ሄደ"
+        },
+        {
+          "word": "ምድብ",
+          "is_error": true,
+          "expected": "ምግብ",
+          "model_detected": true,
+          "top1": "ምግብ"
+        },
+        {
+          "word": "ጠጣ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ብዝ ሰዉቅ ዴስ አሏቸው",
+      "words": [
+        {
+          "word": "ብዝ",
+          "is_error": true,
+          "expected": "ብዙ",
+          "model_detected": true,
+          "top1": "ብዙ"
+        },
+        {
+          "word": "ሰዉቅ",
+          "is_error": true,
+          "expected": "ሰዎች",
+          "model_detected": true,
+          "top1": "ሰዉ"
+        },
+        {
+          "word": "ዴስ",
+          "is_error": true,
+          "expected": "ደስ",
+          "model_detected": true,
+          "top1": "ደስ"
+        },
+        {
+          "word": "አሏቸው",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "አዲሥ ቴክኖሎጂ ፕሮጀቅት",
+      "words": [
+        {
+          "word": "አዲሥ",
+          "is_error": true,
+          "expected": "አዲስ",
+          "model_detected": true,
+          "top1": "አዲስ"
+        },
+        {
+          "word": "ቴክኖሎጂ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፕሮጀቅት",
+          "is_error": true,
+          "expected": "ፕሮጀክት",
+          "model_detected": true,
+          "top1": "ፕሮጀክት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ጠሩ ተምሃሪ ትምህረት ቤቲ",
+      "words": [
+        {
+          "word": "ጠሩ",
+          "is_error": true,
+          "expected": "ጥሩ",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        },
+        {
+          "word": "ተምሃሪ",
+          "is_error": true,
+          "expected": "ተማሪ",
+          "model_detected": true,
+          "top1": "ተማሪ"
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        },
+        {
+          "word": "ቤቲ",
+          "is_error": true,
+          "expected": "ቤት",
+          "model_detected": true,
+          "top1": "ቤት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ደህና ሁነ ትናንቲ",
+      "words": [
+        {
+          "word": "ደህና",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሁነ",
+          "is_error": true,
+          "expected": "ሁን",
+          "model_detected": true,
+          "top1": "ሁን"
+        },
+        {
+          "word": "ትናንቲ",
+          "is_error": true,
+          "expected": "ትናንት",
+          "model_detected": true,
+          "top1": "ትናንት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ኢትዮፒያ ሃገራቸን ናት",
+      "words": [
+        {
+          "word": "ኢትዮፒያ",
+          "is_error": true,
+          "expected": "ኢትዮጵያ",
+          "model_detected": true,
+          "top1": "ኢትዮጵያ"
+        },
+        {
+          "word": "ሃገራቸን",
+          "is_error": true,
+          "expected": "ሀገራቸን",
+          "model_detected": true,
+          "top1": ""
+        },
+        {
+          "word": "ናት",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ኮምፒዩተር ስልኩ ኢንተርኔቲ",
+      "words": [
+        {
+          "word": "ኮምፒዩተር",
+          "is_error": true,
+          "expected": "ኮምፒውተር",
+          "model_detected": true,
+          "top1": "ኮምፒውተር"
+        },
+        {
+          "word": "ስልኩ",
+          "is_error": true,
+          "expected": "ስልክ",
+          "model_detected": true,
+          "top1": "ስልክ"
+        },
+        {
+          "word": "ኢንተርኔቲ",
+          "is_error": true,
+          "expected": "ኢንተርኔት",
+          "model_detected": true,
+          "top1": "ኢንተርኔት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሪፑርት ደብዳቤ ጽሑፍ",
+      "words": [
+        {
+          "word": "ሪፑርት",
+          "is_error": true,
+          "expected": "ሪፖርት",
+          "model_detected": true,
+          "top1": "ሪፖርት"
+        },
+        {
+          "word": "ደብዳቤ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ጽሑፍ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ፈጣን ሩጫ ፈጥነ",
+      "words": [
+        {
+          "word": "ፈጣን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሩጫ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፈጥነ",
+          "is_error": true,
+          "expected": "ፈጥኖ",
+          "model_detected": true,
+          "top1": "ፈጥኖ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ምርምሪ ሪፑርት ቀረበ",
+      "words": [
+        {
+          "word": "ምርምሪ",
+          "is_error": true,
+          "expected": "ምርምር",
+          "model_detected": true,
+          "top1": "ምርምር"
+        },
+        {
+          "word": "ሪፑርት",
+          "is_error": true,
+          "expected": "ሪፖርት",
+          "model_detected": true,
+          "top1": "ሪፖርት"
+        },
+        {
+          "word": "ቀረበ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሶፍዌር ሃርዌር ሲስቴም",
+      "words": [
+        {
+          "word": "ሶፍዌር",
+          "is_error": true,
+          "expected": "ሶፍትዌር",
+          "model_detected": true,
+          "top1": "ሶፍትዌር"
+        },
+        {
+          "word": "ሃርዌር",
+          "is_error": true,
+          "expected": "ሃርድዌር",
+          "model_detected": true,
+          "top1": "ሃርድዌር"
+        },
+        {
+          "word": "ሲስቴም",
+          "is_error": true,
+          "expected": "ሲስተም",
+          "model_detected": true,
+          "top1": "ሲስተም"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቋንቋ ፊዴላት ሰነዲ",
+      "words": [
+        {
+          "word": "ቋንቋ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፊዴላት",
+          "is_error": true,
+          "expected": "ፊደላት",
+          "model_detected": true,
+          "top1": "ፊደላት"
+        },
+        {
+          "word": "ሰነዲ",
+          "is_error": true,
+          "expected": "ሰነድ",
+          "model_detected": true,
+          "top1": "ሰነድ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ዴስ ይላሊ ሁልጊዝ",
+      "words": [
+        {
+          "word": "ዴስ",
+          "is_error": true,
+          "expected": "ደስ",
+          "model_detected": true,
+          "top1": "ደስ"
+        },
+        {
+          "word": "ይላሊ",
+          "is_error": true,
+          "expected": "ይላል",
+          "model_detected": true,
+          "top1": "ይላል"
+        },
+        {
+          "word": "ሁልጊዝ",
+          "is_error": true,
+          "expected": "ሁልጊዜ",
+          "model_detected": true,
+          "top1": "ሁልጊዜ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቤቲ ቤቲ ሄዲ",
+      "words": [
+        {
+          "word": "ቤቲ",
+          "is_error": true,
+          "expected": "ቤት",
+          "model_detected": true,
+          "top1": "ቤት"
+        },
+        {
+          "word": "ቤቲ",
+          "is_error": true,
+          "expected": "ቤት",
+          "model_detected": true,
+          "top1": "ቤት"
+        },
+        {
+          "word": "ሄዲ",
+          "is_error": true,
+          "expected": "ሄደ",
+          "model_detected": true,
+          "top1": "ሄደ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሃዘን ፈሩ አለቀሱ",
+      "words": [
+        {
+          "word": "ሃዘን",
+          "is_error": true,
+          "expected": "ሀዘን",
+          "model_detected": true,
+          "top1": "ሀዘን"
+        },
+        {
+          "word": "ፈሩ",
+          "is_error": true,
+          "expected": "ፈራ",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        },
+        {
+          "word": "አለቀሱ",
+          "is_error": true,
+          "expected": "አለቀሰ",
+          "model_detected": true,
+          "top1": "አለቀሰ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሞቃቷ ሃዘን ሰዓቲ",
+      "words": [
+        {
+          "word": "ሞቃቷ",
+          "is_error": true,
+          "expected": "ሞቃት",
+          "model_detected": true,
+          "top1": "ሞቃት"
+        },
+        {
+          "word": "ሃዘን",
+          "is_error": true,
+          "expected": "ሀዘን",
+          "model_detected": true,
+          "top1": "ሀዘን"
+        },
+        {
+          "word": "ሰዓቲ",
+          "is_error": true,
+          "expected": "ሰዓት",
+          "model_detected": true,
+          "top1": "ሰዓት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ምርምሪ ፕሮጀቅት ሰነዲ",
+      "words": [
+        {
+          "word": "ምርምሪ",
+          "is_error": true,
+          "expected": "ምርምር",
+          "model_detected": true,
+          "top1": "ምርምር"
+        },
+        {
+          "word": "ፕሮጀቅት",
+          "is_error": true,
+          "expected": "ፕሮጀክት",
+          "model_detected": true,
+          "top1": "ፕሮጀክት"
+        },
+        {
+          "word": "ሰነዲ",
+          "is_error": true,
+          "expected": "ሰነድ",
+          "model_detected": true,
+          "top1": "ሰነድ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዉ ሰሞሽ",
+      "words": [
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሰሞሽ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቤቱ ትልቅ ነዉ",
+      "words": [
+        {
+          "word": "ቤቱ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ትልቅ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ነዉ",
+          "is_error": true,
+          "expected": "ነው",
+          "model_detected": true,
+          "top1": "ነው"
+        }
+      ]
+    },
+    {
+      "corrupted": "ዉሃ ጠጣ ምድብ በላ",
+      "words": [
+        {
+          "word": "ዉሃ",
+          "is_error": true,
+          "expected": "ውሃ",
+          "model_detected": true,
+          "top1": "ውሃ"
+        },
+        {
+          "word": "ጠጣ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ምድብ",
+          "is_error": true,
+          "expected": "ምግብ",
+          "model_detected": true,
+          "top1": "ምግብ"
+        },
+        {
+          "word": "በላ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሃገር ፀሃይ ጨረቃ",
+      "words": [
+        {
+          "word": "ሃገር",
+          "is_error": true,
+          "expected": "ሀገር",
+          "model_detected": true,
+          "top1": "ሀገር"
+        },
+        {
+          "word": "ፀሃይ",
+          "is_error": true,
+          "expected": "ፀሐይ",
+          "model_detected": true,
+          "top1": "ፀሐይ"
+        },
+        {
+          "word": "ጨረቃ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ደህና ጠሩ ሀብታሞ",
+      "words": [
+        {
+          "word": "ደህና",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ጠሩ",
+          "is_error": true,
+          "expected": "ጥሩ",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        },
+        {
+          "word": "ሀብታሞ",
+          "is_error": true,
+          "expected": "ሀብታም",
+          "model_detected": true,
+          "top1": "ሀብታም"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዉቅ ተሰባሰቡ ተናግሩ",
+      "words": [
+        {
+          "word": "ሰዉቅ",
+          "is_error": true,
+          "expected": "ሰዎች",
+          "model_detected": true,
+          "top1": "ሰዉ"
+        },
+        {
+          "word": "ተሰባሰቡ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ተናግሩ",
+          "is_error": true,
+          "expected": "ተናገሩ",
+          "model_detected": true,
+          "top1": "ተናገሩ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ዩኒቬርሲቲ ትምህረት ቤቲ",
+      "words": [
+        {
+          "word": "ዩኒቬርሲቲ",
+          "is_error": true,
+          "expected": "ዩኒቨርሲቲ",
+          "model_detected": true,
+          "top1": "ዩኒቨርሲቲ"
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        },
+        {
+          "word": "ቤቲ",
+          "is_error": true,
+          "expected": "ቤት",
+          "model_detected": true,
+          "top1": "ቤት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቴክኖሎጂ ፕሮጀቅት ሪፑርት",
+      "words": [
+        {
+          "word": "ቴክኖሎጂ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፕሮጀቅት",
+          "is_error": true,
+          "expected": "ፕሮጀክት",
+          "model_detected": true,
+          "top1": "ፕሮጀክት"
+        },
+        {
+          "word": "ሪፑርት",
+          "is_error": true,
+          "expected": "ሪፖርት",
+          "model_detected": true,
+          "top1": "ሪፖርት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፊደሎቻቸዉ ትምህረት ቤቻቸዉ",
+      "words": [
+        {
+          "word": "ፊደሎቻቸዉ",
+          "is_error": true,
+          "expected": "ፊደሎቻቸው",
+          "model_detected": true,
+          "top1": ""
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        },
+        {
+          "word": "ቤቻቸዉ",
+          "is_error": true,
+          "expected": "ቤቻቸው",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሶፍዌር ፕሮግራሚ ዲዛይኒ",
+      "words": [
+        {
+          "word": "ሶፍዌር",
+          "is_error": true,
+          "expected": "ሶፍትዌር",
+          "model_detected": true,
+          "top1": "ሶፍትዌር"
+        },
+        {
+          "word": "ፕሮግራሚ",
+          "is_error": true,
+          "expected": "ፕሮግራም",
+          "model_detected": true,
+          "top1": "ፕሮግራም"
+        },
+        {
+          "word": "ዲዛይኒ",
+          "is_error": true,
+          "expected": "ዲዛይን",
+          "model_detected": true,
+          "top1": "ዲዛይን"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዉ ቤቱ ሄዲ ምድብ ጠጣ ተኛ",
+      "words": [
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ቤቱ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሄዲ",
+          "is_error": true,
+          "expected": "ሄደ",
+          "model_detected": true,
+          "top1": "ሄደ"
+        },
+        {
+          "word": "ምድብ",
+          "is_error": true,
+          "expected": "ምግብ",
+          "model_detected": true,
+          "top1": "ምግብ"
+        },
+        {
+          "word": "ጠጣ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ተኛ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቋንቋ ትምህረት ፊዴላት ሰነዲ",
+      "words": [
+        {
+          "word": "ቋንቋ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        },
+        {
+          "word": "ፊዴላት",
+          "is_error": true,
+          "expected": "ፊደላት",
+          "model_detected": true,
+          "top1": "ፊደላት"
+        },
+        {
+          "word": "ሰነዲ",
+          "is_error": true,
+          "expected": "ሰነድ",
+          "model_detected": true,
+          "top1": "ሰነድ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ደህና ሁነ ሰሞሹ",
+      "words": [
+        {
+          "word": "ደህና",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሁነ",
+          "is_error": true,
+          "expected": "ሁን",
+          "model_detected": true,
+          "top1": "ሁን"
+        },
+        {
+          "word": "ሰሞሹ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ሰሞሽ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሃዘን ሳቀ ፈሩ",
+      "words": [
+        {
+          "word": "ሃዘን",
+          "is_error": true,
+          "expected": "ሀዘን",
+          "model_detected": true,
+          "top1": "ሀዘን"
+        },
+        {
+          "word": "ሳቀ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ፈሩ",
+          "is_error": true,
+          "expected": "ፈራ",
+          "model_detected": true,
+          "top1": "ጥሩ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፈጥነ ፈጣን ሩጫ",
+      "words": [
+        {
+          "word": "ፈጥነ",
+          "is_error": true,
+          "expected": "ፈጥኖ",
+          "model_detected": true,
+          "top1": "ፈጥኖ"
+        },
+        {
+          "word": "ፈጣን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሩጫ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሀብታሞ ድሃ ሰዉ",
+      "words": [
+        {
+          "word": "ሀብታሞ",
+          "is_error": true,
+          "expected": "ሀብታም",
+          "model_detected": true,
+          "top1": "ሀብታም"
+        },
+        {
+          "word": "ድሃ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቀዝቃዛ ሞቃቷ ምሸት",
+      "words": [
+        {
+          "word": "ቀዝቃዛ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሞቃቷ",
+          "is_error": true,
+          "expected": "ሞቃት",
+          "model_detected": true,
+          "top1": "ሞቃት"
+        },
+        {
+          "word": "ምሸት",
+          "is_error": true,
+          "expected": "ምሽት",
+          "model_detected": true,
+          "top1": "ምሽት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቀናቲ ሰዓቲ ቀን",
+      "words": [
+        {
+          "word": "ቀናቲ",
+          "is_error": true,
+          "expected": "ቀናት",
+          "model_detected": true,
+          "top1": "ቀናት"
+        },
+        {
+          "word": "ሰዓቲ",
+          "is_error": true,
+          "expected": "ሰዓት",
+          "model_detected": true,
+          "top1": "ሰዓት"
+        },
+        {
+          "word": "ቀን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሰዉቅ ወደዳ ጠላ",
+      "words": [
+        {
+          "word": "ሰዉቅ",
+          "is_error": true,
+          "expected": "ሰዎች",
+          "model_detected": true,
+          "top1": "ሰዉ"
+        },
+        {
+          "word": "ወደዳ",
+          "is_error": true,
+          "expected": "ወደደ",
+          "model_detected": true,
+          "top1": "ወደደ"
+        },
+        {
+          "word": "ጠላ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": "ጠጣ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ዘፈኒ ጨፈሩ ሳቀ",
+      "words": [
+        {
+          "word": "ዘፈኒ",
+          "is_error": true,
+          "expected": "ዘፈነ",
+          "model_detected": true,
+          "top1": "ዘፈነ"
+        },
+        {
+          "word": "ጨፈሩ",
+          "is_error": true,
+          "expected": "ጨፈረ",
+          "model_detected": true,
+          "top1": "ጨፈረ"
+        },
+        {
+          "word": "ሳቀ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ምርምሪ ወረቀቲ ቀረበ",
+      "words": [
+        {
+          "word": "ምርምሪ",
+          "is_error": true,
+          "expected": "ምርምር",
+          "model_detected": true,
+          "top1": "ምርምር"
+        },
+        {
+          "word": "ወረቀቲ",
+          "is_error": true,
+          "expected": "ወረቀት",
+          "model_detected": true,
+          "top1": "ወረቀት"
+        },
+        {
+          "word": "ቀረበ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ሪፑርት አቀረበ ደህና",
+      "words": [
+        {
+          "word": "ሪፑርት",
+          "is_error": true,
+          "expected": "ሪፖርት",
+          "model_detected": true,
+          "top1": "ሪፖርት"
+        },
+        {
+          "word": "አቀረበ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ደህና",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ምሸት ሌሊቲ ጣዋት",
+      "words": [
+        {
+          "word": "ምሸት",
+          "is_error": true,
+          "expected": "ምሽት",
+          "model_detected": true,
+          "top1": "ምሽት"
+        },
+        {
+          "word": "ሌሊቲ",
+          "is_error": true,
+          "expected": "ሌሊት",
+          "model_detected": true,
+          "top1": "ሌሊት"
+        },
+        {
+          "word": "ጣዋት",
+          "is_error": true,
+          "expected": "ጠዋት",
+          "model_detected": true,
+          "top1": "ጠዋት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሞኝ ብልሂ ደፋሩ",
+      "words": [
+        {
+          "word": "ሞኝ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ብልሂ",
+          "is_error": true,
+          "expected": "ብልህ",
+          "model_detected": true,
+          "top1": "ብልህ"
+        },
+        {
+          "word": "ደፋሩ",
+          "is_error": true,
+          "expected": "ደፋር",
+          "model_detected": true,
+          "top1": "ደፋር"
+        }
+      ]
+    },
+    {
+      "corrupted": "ኢትዮፒያ አፍሪካ",
+      "words": [
+        {
+          "word": "ኢትዮፒያ",
+          "is_error": true,
+          "expected": "ኢትዮጵያ",
+          "model_detected": true,
+          "top1": "ኢትዮጵያ"
+        },
+        {
+          "word": "አፍሪካ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ዶክተር ሆስፒታሌ ሄዲ",
+      "words": [
+        {
+          "word": "ዶክተር",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሆስፒታሌ",
+          "is_error": true,
+          "expected": "ሆስፒታል",
+          "model_detected": true,
+          "top1": "ሆስፒታል"
+        },
+        {
+          "word": "ሄዲ",
+          "is_error": true,
+          "expected": "ሄደ",
+          "model_detected": true,
+          "top1": "ሄደ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ፖሊስ ባንክ ሄዲ",
+      "words": [
+        {
+          "word": "ፖሊስ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ባንክ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሄዲ",
+          "is_error": true,
+          "expected": "ሄደ",
+          "model_detected": true,
+          "top1": "ሄደ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቤተ-ክርስቲያን ሄዲ ጸለየ",
+      "words": [
+        {
+          "word": "ቤተ-ክርስቲያን",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሄዲ",
+          "is_error": true,
+          "expected": "ሄደ",
+          "model_detected": true,
+          "top1": "ሄደ"
+        },
+        {
+          "word": "ጸለየ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": true,
+          "top1": ""
+        }
+      ]
+    },
+    {
+      "corrupted": "ቋንቋ ትምህረት ቤቲ",
+      "words": [
+        {
+          "word": "ቋንቋ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ትምህረት",
+          "is_error": true,
+          "expected": "ትምህርት",
+          "model_detected": true,
+          "top1": "ትምህርት"
+        },
+        {
+          "word": "ቤቲ",
+          "is_error": true,
+          "expected": "ቤት",
+          "model_detected": true,
+          "top1": "ቤት"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሶፍዌር ሃርዌር ሲስቴም",
+      "words": [
+        {
+          "word": "ሶፍዌር",
+          "is_error": true,
+          "expected": "ሶፍትዌር",
+          "model_detected": true,
+          "top1": "ሶፍትዌር"
+        },
+        {
+          "word": "ሃርዌር",
+          "is_error": true,
+          "expected": "ሃርድዌር",
+          "model_detected": true,
+          "top1": "ሃርድዌር"
+        },
+        {
+          "word": "ሲስቴም",
+          "is_error": true,
+          "expected": "ሲስተም",
+          "model_detected": true,
+          "top1": "ሲስተም"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሪፑርት ደብዳቤ ሰነዲ",
+      "words": [
+        {
+          "word": "ሪፑርት",
+          "is_error": true,
+          "expected": "ሪፖርት",
+          "model_detected": true,
+          "top1": "ሪፖርት"
+        },
+        {
+          "word": "ደብዳቤ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ሰነዲ",
+          "is_error": true,
+          "expected": "ሰነድ",
+          "model_detected": true,
+          "top1": "ሰነድ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ሃዘን ደስቻ ሳቀ አለቀሱ",
+      "words": [
+        {
+          "word": "ሃዘን",
+          "is_error": true,
+          "expected": "ሀዘን",
+          "model_detected": true,
+          "top1": "ሀዘን"
+        },
+        {
+          "word": "ደስቻ",
+          "is_error": true,
+          "expected": "ደስታ",
+          "model_detected": true,
+          "top1": "ደስ"
+        },
+        {
+          "word": "ሳቀ",
+          "is_error": false,
+          "expected": "",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "አለቀሱ",
+          "is_error": true,
+          "expected": "አለቀሰ",
+          "model_detected": true,
+          "top1": "አለቀሰ"
+        }
+      ]
+    },
+    {
+      "corrupted": "ቤቲ ሰዉ ምድብ ዉሃ",
+      "words": [
+        {
+          "word": "ቤቲ",
+          "is_error": true,
+          "expected": "ቤት",
+          "model_detected": true,
+          "top1": "ቤት"
+        },
+        {
+          "word": "ሰዉ",
+          "is_error": true,
+          "expected": "ሰው",
+          "model_detected": false,
+          "top1": ""
+        },
+        {
+          "word": "ምድብ",
+          "is_error": true,
+          "expected": "ምግብ",
+          "model_detected": true,
+          "top1": "ምግብ"
+        },
+        {
+          "word": "ዉሃ",
+          "is_error": true,
+          "expected": "ውሃ",
+          "model_detected": true,
+          "top1": "ውሃ"
+        }
+      ]
+    }
+  ]
+}

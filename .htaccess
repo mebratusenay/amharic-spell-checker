@@ -1,0 +1,19 @@
+# =============================================
+# Disable compression entirely for this app
+# =============================================
+
+# Turn off mod_deflate for all responses
+<IfModule mod_deflate.c>
+    SetEnv no-gzip 1
+    SetEnv dont-vary 1
+</IfModule>
+
+# Turn off mod_brotli if present
+<IfModule mod_brotli.c>
+    SetEnv no-brotli 1
+</IfModule>
+
+# PHP settings
+php_value output_buffering Off
+php_value zlib.output_compression Off
+php_flag display_errors Off
